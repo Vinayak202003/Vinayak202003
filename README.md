@@ -63,7 +63,8 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 ## 📄 Resume
 
 <p>
-  <a href="[https://github.com/Vinayak202003/Vinayak202003/blob/main/Vinayak_Resume.pdf](https://drive.google.com/file/d/1B21_inz9KXJ96u46idNOpCFGlP88KFTJ/view?usp=drive_link)"><img src="https://img.shields.io/badge/View_My_Resume-PDF-0077B5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="View my resume"/></a>
+<p>
+  <a href="https://drive.google.com/file/d/1B21_inz9KXJ96u46idNOpCFGlP88KFTJ/view?usp=sharing"><img src="https://img.shields.io/badge/View_My_Resume-PDF-0077B5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="View my resume"/></a>
 </p>
 
 ## 🎓 Education
