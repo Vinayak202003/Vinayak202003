@@ -1,28 +1,32 @@
-# Vinayak VH
+# 👋 Vinayak VH
 
-**DevOps Engineer | AWS Certified Cloud Practitioner | Kerala, India**
+**DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
 
-[LinkedIn](https://www.linkedin.com/in/vhvinayak/) · [GitHub](https://github.com/Vinayak202003) · [Email](mailto:vhvinayak03@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Vinayak202003"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:vhvinayak03@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-## About
+## 🚀 About
 
 Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experience building Jenkins CI/CD pipelines, containerizing applications with Docker and deploying them to Amazon EKS. Seeking Cloud Engineer and DevOps roles, with the goal of growing into Site Reliability Engineering.
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 | Area | Tools |
 |---|---|
-| Cloud | AWS (EC2, EKS, RDS, VPC, IAM, S3, EBS, ELB), Microsoft Azure |
-| CI/CD & Build | Jenkins, Maven, Nexus Repository, Git, GitHub |
-| Containers & Orchestration | Docker, Docker Hub, Kubernetes, Helm |
-| IaC & Configuration | Terraform, AWS CloudFormation, Ansible |
-| Monitoring & Code Quality | Prometheus, Grafana, SonarQube |
-| Servers & Database | Linux (Ubuntu, Red Hat), Apache Tomcat, Nginx, MySQL |
-| Programming | Python, Java |
+| **Cloud** | <img src="https://skillicons.dev/icons?i=aws,azure" alt="Cloud logos"/><br/>AWS (EC2, EKS, RDS, VPC, IAM, S3, EBS, ELB), Microsoft Azure |
+| **CI/CD & Build** | <img src="https://skillicons.dev/icons?i=jenkins,maven,git,github" alt="CI/CD & Build logos"/><br/>Jenkins, Maven, Nexus Repository, Git, GitHub |
+| **Containers & Orchestration** | <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Containers & Orchestration logos"/><br/>Docker, Docker Hub, Kubernetes, Helm |
+| **IaC & Configuration** | <img src="https://skillicons.dev/icons?i=terraform,ansible" alt="IaC & Configuration logos"/><br/>Terraform, AWS CloudFormation, Ansible |
+| **Monitoring & Code Quality** | <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring & Code Quality logos"/><br/>Prometheus, Grafana, SonarQube |
+| **Servers & Database** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,redhat,nginx,mysql" alt="Servers & Database logos"/><br/>Linux (Ubuntu, Red Hat), Apache Tomcat, Nginx, MySQL |
+| **Programming** | <img src="https://skillicons.dev/icons?i=python,java" alt="Programming logos"/><br/>Python, Java |
 
-## Projects
+## 💻 Projects
 
 ### [Products API: CI/CD on Amazon EKS with RDS](https://github.com/Vinayak202003/Products-Api)
 `Jenkins` `Maven` `Spring Boot` `Docker` `Amazon EKS` `Amazon RDS` `SonarQube`
@@ -49,11 +53,25 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 
 - Developed a legal chatbot that uses retrieval-augmented generation over consumer laws and legal documents.
 
-## Certification
+## 🏆 Certifications
 
-**AWS Certified Cloud Practitioner**, Amazon Web Services · [Verify](https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url)
+<p>
+  <a href="https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url"><img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
+</p>
 
-## Education
+| Certification | Issuer | Credential |
+|---|---|---|
+| AWS Certified Cloud Practitioner | Amazon Web Services | [Verify](https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url) |
+| Foundation of Cyber Security | Google (Coursera) | Completed |
+| Basics of Python | Infosys Springboard | Completed |
+
+## 📄 Resume
+
+<p>
+  <a href="https://github.com/Vinayak202003/Vinayak202003/blob/main/Vinayak_Resume.pdf"><img src="https://img.shields.io/badge/View_My_Resume-PDF-0077B5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="View my resume"/></a>
+</p>
+
+## 🎓 Education
 
 - **Master of Computer Applications**, Amrita Vishwa Vidyapeetham, Kochi (2024–2026)
 - **Bachelor of Computer Applications**, Kristu Jayanti College, Bengaluru (2021–2024)
