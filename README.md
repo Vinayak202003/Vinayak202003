@@ -1,11 +1,12 @@
 # 👋 Vinayak VH
 
-**Junior DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
+**DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
 
 <p>
   <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
   <a href="https://github.com/Vinayak202003"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
   <a href="mailto:vhvinayak03@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"/></a>
+  <a href="YOUR_WEBSITE_URL"><img src="https://cdn.simpleicons.org/googlechrome" width="48" height="48" alt="Website"/></a>
 </p>
 
 ---
