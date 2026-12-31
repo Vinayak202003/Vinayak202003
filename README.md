@@ -1,6 +1,6 @@
 # 👋 Vinayak VH
 
-**DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
+**Junior DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
 
 <p>
   <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
@@ -19,7 +19,7 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 
 | Area | Tools |
 |---|---|
-| **Cloud** | <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" alt="aws"/></a> <a href="https://azure.microsoft.com"><img src="https://skillicons.dev/icons?i=azure" alt="azure"/></a><br/>AWS (EC2, EKS, RDS, VPC, IAM, S3, EBS, ELB), Microsoft Azure |
+| **Cloud** | <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" alt="aws"/></a> <a href="https://azure.microsoft.com"><img src="https://skillicons.dev/icons?i=azure" alt="azure"/></a><br/>AWS, Microsoft Azure |
 | **CI/CD & Build** | <a href="https://www.jenkins.io"><img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins"/></a> <a href="https://maven.apache.org"><img src="https://skillicons.dev/icons?i=maven" alt="maven"/></a> <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="git"/></a> <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" alt="github"/></a><br/>Jenkins, Maven, Nexus Repository, Git, GitHub |
 | **Containers & Orchestration** | <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" alt="docker"/></a> <a href="https://kubernetes.io"><img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes"/></a><br/>Docker, Docker Hub, Kubernetes, Helm |
 | **IaC & Configuration** | <a href="https://developer.hashicorp.com/terraform"><img src="https://skillicons.dev/icons?i=terraform" alt="terraform"/></a> <a href="https://www.ansible.com"><img src="https://skillicons.dev/icons?i=ansible" alt="ansible"/></a><br/>Terraform, AWS CloudFormation, Ansible |
