@@ -3,10 +3,9 @@
 **DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
 
 <p>
-  <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Vinayak202003"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:vhvinayak03@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Website-Under_Maintenance-lightgrey?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website under maintenance"/>
+  <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+  <a href="https://github.com/Vinayak202003"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+  <a href="mailto:vhvinayak03@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"/></a>
 </p>
 
 ---
@@ -57,7 +56,7 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 ## 🏆 Certification
 
 <p>
-  <a href="https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url"><img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
+  <a href="https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" height="150" alt="AWS Certified Cloud Practitioner badge"/></a>
 </p>
 
 ## 📄 Resume
