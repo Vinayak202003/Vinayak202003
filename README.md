@@ -1,6 +1,6 @@
 # 👋 Vinayak VH
 
-**DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
+**Junior DevOps Engineer | AWS Certified Cloud Practitioner | 📍 Kerala, India**
 
 <p>
   <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
