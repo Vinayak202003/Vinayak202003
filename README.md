@@ -6,6 +6,7 @@
   <a href="https://www.linkedin.com/in/vhvinayak/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Vinayak202003"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:vhvinayak03@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Website-Under_Maintenance-lightgrey?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website under maintenance"/>
 </p>
 
 ---
@@ -18,13 +19,13 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 
 | Area | Tools |
 |---|---|
-| **Cloud** | <img src="https://skillicons.dev/icons?i=aws,azure" alt="Cloud logos"/><br/>AWS (EC2, EKS, RDS, VPC, IAM, S3, EBS, ELB), Microsoft Azure |
-| **CI/CD & Build** | <img src="https://skillicons.dev/icons?i=jenkins,maven,git,github" alt="CI/CD & Build logos"/><br/>Jenkins, Maven, Nexus Repository, Git, GitHub |
-| **Containers & Orchestration** | <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Containers & Orchestration logos"/><br/>Docker, Docker Hub, Kubernetes, Helm |
-| **IaC & Configuration** | <img src="https://skillicons.dev/icons?i=terraform,ansible" alt="IaC & Configuration logos"/><br/>Terraform, AWS CloudFormation, Ansible |
-| **Monitoring & Code Quality** | <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring & Code Quality logos"/><br/>Prometheus, Grafana, SonarQube |
-| **Servers & Database** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,redhat,nginx,mysql" alt="Servers & Database logos"/><br/>Linux (Ubuntu, Red Hat), Apache Tomcat, Nginx, MySQL |
-| **Programming** | <img src="https://skillicons.dev/icons?i=python,java" alt="Programming logos"/><br/>Python, Java |
+| **Cloud** | <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" alt="aws"/></a> <a href="https://azure.microsoft.com"><img src="https://skillicons.dev/icons?i=azure" alt="azure"/></a><br/>AWS (EC2, EKS, RDS, VPC, IAM, S3, EBS, ELB), Microsoft Azure |
+| **CI/CD & Build** | <a href="https://www.jenkins.io"><img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins"/></a> <a href="https://maven.apache.org"><img src="https://skillicons.dev/icons?i=maven" alt="maven"/></a> <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="git"/></a> <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" alt="github"/></a><br/>Jenkins, Maven, Nexus Repository, Git, GitHub |
+| **Containers & Orchestration** | <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" alt="docker"/></a> <a href="https://kubernetes.io"><img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes"/></a><br/>Docker, Docker Hub, Kubernetes, Helm |
+| **IaC & Configuration** | <a href="https://developer.hashicorp.com/terraform"><img src="https://skillicons.dev/icons?i=terraform" alt="terraform"/></a> <a href="https://www.ansible.com"><img src="https://skillicons.dev/icons?i=ansible" alt="ansible"/></a><br/>Terraform, AWS CloudFormation, Ansible |
+| **Monitoring & Code Quality** | <a href="https://prometheus.io"><img src="https://skillicons.dev/icons?i=prometheus" alt="prometheus"/></a> <a href="https://grafana.com"><img src="https://skillicons.dev/icons?i=grafana" alt="grafana"/></a><br/>Prometheus, Grafana, SonarQube |
+| **Servers & Database** | <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" alt="linux"/></a> <a href="https://ubuntu.com"><img src="https://skillicons.dev/icons?i=ubuntu" alt="ubuntu"/></a> <a href="https://www.redhat.com"><img src="https://skillicons.dev/icons?i=redhat" alt="redhat"/></a> <a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx" alt="nginx"/></a> <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" alt="mysql"/></a><br/>Linux (Ubuntu, Red Hat), Apache Tomcat, Nginx, MySQL |
+| **Programming** | <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" alt="python"/></a> <a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" alt="java"/></a><br/>Python, Java |
 
 ## 💻 Projects
 
@@ -53,17 +54,11 @@ Cloud/DevOps fresher and AWS Certified Cloud Practitioner with project experienc
 
 - Developed a legal chatbot that uses retrieval-augmented generation over consumer laws and legal documents.
 
-## 🏆 Certifications
+## 🏆 Certification
 
 <p>
   <a href="https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url"><img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
 </p>
-
-| Certification | Issuer | Credential |
-|---|---|---|
-| AWS Certified Cloud Practitioner | Amazon Web Services | [Verify](https://www.credly.com/badges/d07e7288-8cc1-4716-964b-90a1efd79ca2/public_url) |
-| Foundation of Cyber Security | Google (Coursera) | Completed |
-| Basics of Python | Infosys Springboard | Completed |
 
 ## 📄 Resume
 
