@@ -28,3 +28,5 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vinayak202003&show_icons=true&locale=en&layout=compact" alt="vinayak202003" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vinayak202003&show_icons=true&locale=en" alt="vinayak202003" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vinayak202003&" alt="vinayak202003" /></p>
